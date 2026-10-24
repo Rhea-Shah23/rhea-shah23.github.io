@@ -3,384 +3,347 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rhea Shah - Machine Learning Engineer</title>
-    <link rel="icon" href="favicon.svg"/>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Courier New', monospace;
-            background-color: #f5f5f5;
-            color: #2c2c2c;
-            line-height: 1.6;
-            padding: 40px 20px;
-            font-weight: 550; 
-        }
-        
-        a {
-            color: #2c2c2c;
-            text-decoration: none;
-            transition: color 0.3s; 
-        }
-
-        a:hover {
-            color: #666;
-        }
-
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-
-        .header-links {
-            display: flex;
-            justify-content: space-between;
-            flex-wrap: wrap;
-            gap: 20px;
-            padding: 20px 0;
-            border-bottom: 1px solid #d0d0d0;
-            margin-bottom: 40px;
-            font-size: 14px;
-        }
-
-        .header-links a {
-            color: #2c2c2c;
-            text-decoration: none;
-            transition: color 0.3s;
-        }
-
-        .header-links a:hover {
-            color: #666;
-        }
-
-        .profile-section {
-            display: flex;
-            align-items: center;
-            gap: 30px;
-            margin-bottom: 60px;
-        }
-
-        .profile-image {
-            width: 150px;
-            height: 150px;
-            border-radius: 50%;
-            background-color: #e0e0e0;
-            border: 3px solid #d0d0d0;
-        }
-
-        .profile-info h1 {
-            font-size: 48px;
-            margin-bottom: 10px;
-        }
-
-        .profile-info .subtitle {
-            color: #666;
-            font-size: 18px;
-        }
-
-        .cursor {
-            display: inline-block;
-            width: 3px;
-            height: 1em;
-            background-color: #2c2c2c;
-            margin-left: 5px;
-            animation: blink 1s infinite;
-        }
-
-        @keyframes blink {
-            0%, 49% {
-                opacity: 1;
-            }
-            50%, 100% {
-                opacity: 0;
-            }
-        }
-
-        section {
-            margin-bottom: 30px;
-        }
-
-        .section-title {
-            color: #666;
-            font-size: 16px;
-            margin-bottom: 30px;
-            padding-bottom: 5px;
-            border-bottom: 1px solid #d0d0d0;
-        }
-
-        .about-text {
-            line-height: 1.8;
-            font-size: 15px;
-        }
-
-        .job {
-            margin-bottom: 50px;
-        }
-
-        .job-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 20px;
-            flex-wrap: wrap;
-            gap: 15px;
-            flex-direction: row-reverse;
-        }
-
-        .job-date {
-            color: #666;
-            font-size: 14px;
-        }
-
-        .job-title {
-            border: 1px solid #2c2c2c;
-            padding: 8px 16px;
-            display: inline-block;
-        }
-
-        .job-title .company {
-            font-weight: bold;
-        }
-
-        .job-title .role {
-            color: #666;
-        }
-
-        .job-description {
-            margin-left: 20px;
-        }
-
-        .job-description li {
-            margin-bottom: 15px;
-            line-height: 1.7;
-        }
-
-        .tech-stack {
-            color: #666;
-            font-size: 14px;
-            margin-top: 15px;
-            font-style: italic;
-        }
-
-        .projects-grid {
-            display: grid;
-            gap: 20px;
-        }
-
-        .project-row {
-            display: grid;
-            grid-template-columns: 2fr 1fr 1fr 1fr;
-            gap: 20px;
-            align-items: center;
-            padding: 15px 0;
-            border-bottom: 1px solid #e0e0e0;
-        }
-
-        .project-name {
-            font-weight: bold;
-        }
-
-        .project-tag {
-            border: 1px solid #2c2c2c;
-            padding: 6px 16px;
-            text-align: center;
-            border-radius: 20px;
-            font-size: 13px;
-        }
-
-        @media (max-width: 768px) {
-            .profile-section {
-                flex-direction: column;
-                text-align: center;
-            }
-
-            .profile-info h1 {
-                font-size: 32px;
-            }
-
-            .header-links {
-                flex-direction: column;
-                gap: 10px;
-            }
-
-            .job-header {
-                flex-direction: column;
-                align-items: flex-start;
-            }
-
-            .project-row {
-                grid-template-columns: 1fr;
-                gap: 10px;
-            }
-
-            .project-tag {
-                width: fit-content;
-            }
-        }
-    </style>
+    <title>Rhea Shah — ML Engineer</title>
+    <meta name="description" content="Rhea Shah — CS at UIUC. Machine learning, systems, and a long reading list.">
+    <link rel="icon" href="favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="container">
-        <div class="header-links">
-            <div>//email: <a href="mailto:rheats2@illinois.edu">rheats2@illinois.edu</a></div>
-            <!-- <div>//linkedin: <a href="https://linkedin.com/in/rheatshah" target="_blank">linkedin.com/in/rheatshah</a></div> -->
-            <div>//github: <a href="https://github.com/Rhea-Shah23" target="_blank">github.com/Rhea-Shah23</a></div>
-            <div>//photos: <a href="photos.html">view photos</a></div>
-            <div>//blog: <a href="blog.html">view blog</a></div>
-        </div>
 
-        <div class="profile-section">
-            <div class="profile-info">
-                <h1>&lt;Rhea Shah&gt;<span class="cursor"></span></h1>
-                <div class="subtitle">//CS @ UIUC</div>
-                <div class="subtitle">//Machine Learning Engineer</div>
-            </div>
-        </div>
-
-        <section>
-            <div class="section-title">//about</div>
-            <div class="about-text">
-                Hello World, I'm Rhea Shah! <br><br>
-
-                I'm studying computer science at the university of illinois urbana-champaign. I'm passionate about all things machine learning, whether that be computer vision, natural language, agents, or reinforcement learning, i love learning and applying different concepts. I'm also super passionate about building, I love building side projects and useful tools for myself and peers! <br><br>
-                
-                In my free time, I love spending time outdoors either by hiking, travelling, or just sitting outside. Fun fact: I've summitted mt. kilimanjaro! I also love fitness and just finished my first triathlon! To learn more about my life check out some <a href="photos.html">photos</a> and/or my <a href="rheatshah.substack.com">substack</a> <br><br>
-            </div>
-        </section>
-
-        <section>
-            <div class="section-title">//work experience</div>
-
-            <div class="job">
-                <div class="job-header">
-                    <div class="job-date">September 2025 - Present</div>
-                    <div class="job-title">
-                        <span class="company">John Deere</span> <span class="role">//Machine Learning Engineer</span>
-                    </div>
-                </div>
-                <ul class="job-description">
-                    <li> Deployed ML artifact removal pipeline to 10K+ farmers using Pytorch, reducing yield map noise by 73%, validated through a 20-customer panel </li>
-                    <li> Designed and implemented a self-supervised learning quality metric adopted company-wide as a customer-facing standard, enabling automated scoring and flagging of low-confidence regions.</li>
-                    <li> Developed computer vision and reinforcement learning features for autonomous combine harvesters, integrating multi-sensor fusion for real-time obstacle detection and harvesting path optimization.</li>
-                    <li> Translated complex analytical findings into professional reports and presentations, communicating technical insights to key stakeholders to inform business decisions</li>
-                </ul>
-                <div class="tech-stack">transformer / reinforcement learning / deep learning / computer vision</div>
-            </div>
-
-            <div class="job">
-                <div class="job-header">
-                    <div class="job-date">August 2024 - June 2025</div>
-                    <div class="job-title">
-                        <span class="company">MIT Lincoln Lab</span> <span class="role">//computer vision intern</span>
-                    </div>
-                </div>
-                <ul class="job-description">
-                    <li> Engineered a deep learning pipeline to classify 3D printing failures using a curated 10K-image subset of the CAXTON dataset. </li>
-                    <li> Benchmarked ResNet, ViT, and Swin Models with ResNet50 achieving 89% accuracy; used feature extraction to cut model size by 99.9%. </li>
-                    <li> Resolved data quality issues and conducted model analysis to inform autonomous defect detection in additive manufacturing. </li>
-                </ul>
-                <div class="tech-stack">transformer / computer vision / big data / anomaly detection</div>
-            </div>
-
-            <div class="job">
-                <div class="job-header">
-                    <div class="job-date">May 2024 - May 2025</div>
-                    <div class="job-title">
-                        <span class="company">MIT Lincoln Lab</span> <span class="role">//natural language processing intern</span>
-                    </div>
-                </div>
-                <ul class="job-description">
-                    <li> Fine-tuned BERT and integrated SVMs using PyTorch and Hugging Face to build a robust fake news classifier</li>
-                    <lit> Benchmarked CNNs, RNNs, and transformers to optimize performance and generalize misinformation detection across sources</lit>
-                    <li> Strengthened skills in Python, scikit-learn, PyTorch, and Hugging Face Transformers through iterative model development</li>
-                </ul>
-                <div class="tech-stack"> hugging face / natural language processing / bert </div>
-            </div>
-        </section>
-
-        <section>
-            <div class="section-title">//projects</div>
-            <div class="projects-grid">
-                <div class="project-row">
-                    <div class="project-name"><a href="https://github.com/Rhea-Shah23/DiabeticRetinopathyResearch" target="_blank">Advancing Diabetic Retinopathy Diagnosis: Deep Learning Approach Using Vision Transformers</a></div>
-                    <div class="project-tag">NeurIPS2024</div>
-                    <div class="project-tag">Computer Vision</div>
-                    <div class="project-tag">Medical Technology</div>
-                </div>
-
-                <div class="project-row">
-                    <div class="project-name"><a href="https://github.com/Rhea-Shah23/x-engagement-predictor" target="_blank">TweetSim: Predict Tweet Engagement Before You Post</a></div>
-                    <div class="project-tag">Command Line Interface</div>
-                    <div class="project-tag">Natural Language Processing</div>
-                    <div class="project-tag">Sentiment Analysis</div>
-                </div>
-
-                <div class="project-row">
-                    <div class="project-name"><a href="https://github.com/Rhea-Shah23/ARGreeksLab" target="_blank">ARGreeksLab: Visualize 3D Options Pricing in AR</a></div>
-                    <div class="project-tag">iOS App Development</div>
-                    <div class="project-tag">Options Pricing</div>
-                    <div class="project-tag">Augmented Reality</div>
-                </div>
-
-                <div class="project-row">
-                    <div class="project-name"><a href="https://github.com/Rhea-Shah23/CryptoRiskEngine" target="_blank">Distributed Real-Time Risk Engine for Crypto Derivatives</a></div>
-                    <div class="project-tag">End-to-End</div>
-                    <div class="project-tag">Quant Finance</div>
-                    <div class="project-tag">2025</div>
-                </div>
-            </div>
-        </section>
-
-        <section>
-            <div class="section-title">//communities</div>
-
-            <div class="job">
-                <div class="job-header">
-                    <div class="job-date"> january 2026 - present </div>
-                    <div class="job-title">
-                        <span class="company">Quant @ Illinois</span> <span class="role">//software developer</span>
-                    </div>
-                </div>
-                <ul class="job-description">
-                    <li> Collaborated with a team of developers to build and maintain software tools supporting the club's quantitative finance initiatives </li>
-                    <li> Contributed to a cross-functional team bridging software engineering and finance, helping drive the club's technical direction </li>
-                </ul>
-            </div>
-
-            <div class="job">
-                <div class="job-header">
-                    <div class="job-date">august 2025 - present</div>
-                    <div class="job-title">
-                        <span class="company">BuildIllinois</span> <span class="role">//executive member</span>
-                    </div>
-                </div>
-                <ul class="job-description">
-                    <li> Organized a 500+ person hackathon, sponsored by YC-Backed companies, fostering innovation and collaboration among student developers.</li>
-                    <li> Built a thriving entrepreneurial ecosystem at UIUC, organizing hackathons, summits, and retreats that connected 1,000+ students with investors and founders from Y Combinator, Sequoia, and Google </li>
-                    <li> Facilitated partnerships with leading VCs and tech companies, securing $120k+ in prizes and creating fast-track opportunities to accelerators for student builders </li>
-                </ul>
-            </div>
-
-            <div class="job">
-                <div class="job-header">
-                    <div class="job-date">august 2025 - present</div>
-                    <div class="job-title">
-                        <span class="company">Women in Computer Science</span> <span class="role">//workshops committee developer</span>
-                    </div>
-                </div>
-                <ul class="job-description">
-                    <li> Designed and deveoped machine learning and computing workshops for college and high school students, consistently engaging audiences with 30+ students</li>
-                    <li> Created accessible educational content that introduced underrepresented populations to computing topics fostering interest in computer science</li>
-                    <li> Built a welcoming learning enviornment that helps bridge the gender gap in technology education</li>
-                </ul>
-            </div>
-        </section>
-
-        
+<header class="bar">
+    <div class="wrap">
+        <div class="path">rhea@uiuc:<b>~</b>$</div>
+        <nav>
+            <a href="#about">about</a>
+            <a href="#work">work</a>
+            <a href="#projects">projects</a>
+            <a href="#communities">communities</a>
+            <a href="#now">now</a>
+            <a href="photos.html">photos</a>
+            <a href="blog.html">blog</a>
+        </nav>
     </div>
+</header>
+
+<main class="wrap">
+
+    <div class="hero">
+        <div class="prompt"><span>$</span> whoami</div>
+        <h1>Rhea Shah<span class="cursor" aria-hidden="true"></span></h1>
+        <div class="sub">
+            <b>CS @ UIUC</b> · Grainger College of Engineering · Hoeft Technology &amp; Management minor
+        </div>
+        <div class="sub"><b>Builder &amp; leader</b> · shipping ML and systems, and running communities of student builders</div>
+        <div class="contact">
+            <span>//</span>
+            <a href="mailto:rheats2@illinois.edu">rheats2@illinois.edu</a>
+            <a href="https://www.linkedin.com/in/rheatshah" target="_blank" rel="noopener">linkedin</a>
+            <a href="https://github.com/Rhea-Shah23" target="_blank" rel="noopener">github</a>
+        </div>
+    </div>
+
+    <section id="about" class="about">
+        <div class="sh"><span class="cmd"><i>$</i> cat about.md</span><h2>about</h2></div>
+        <p>Hello, World. I'm Rhea Shah!</p>
+        <p>
+            I study CS at UIUC, working on machine learning and <a href="https://github.com/Rhea-Shah23/marrow" target="_blank" rel="noopener">low-level systems</a>. I like solving real problems with <a href="https://github.com/Rhea-Shah23/DiabeticRetinopathyResearch" target="_blank" rel="noopener">computer vision</a>, NLP, agents, RL, low-level optimization, and systems thinking. I build cool tools for myself and share them with the world on <a href="https://github.com/Rhea-Shah23" target="_blank" rel="noopener">GitHub</a>.
+        </p>
+        <p>
+            The more I work on my laptop, the more of my free time I spend outside. I've summited Mt. Kilimanjaro, trekked to Machu Picchu via the Salkantay trail, race triathlons, and love going on walks. I also 3D print, which started in the pandemic with protective equipment for healthcare workers and has since drifted toward trinkets, household tools, and a sign for my local yoga center. I love to travel, make friends with locals, try new food, and take <a href="photos.html">pictures</a>. I also love learning about new things, so check out my <a href="#now">learning constellation</a> below.
+        </p>
+    </section>
+
+    <section id="work">
+        <div class="sh"><span class="cmd"><i>$</i> git log --author=rhea</span><h2>work experience</h2></div>
+
+        <div class="entry">
+            <div class="entry-head">
+                <h3>Synchrony Financial <span class="role">// AI Systems Intern, Credit Modeling</span></h3>
+                <span class="when">Sept 2026 – Present</span>
+            </div>
+            <ul>
+                <li>Strengthened credit model governance across a multi-million-account lending portfolio by building automated PySpark data validation and drift-detection pipelines, flagging 15% of low-confidence model regions ahead of quarterly governance review and cutting manual QA effort by 30%.</li>
+                <li>Accelerated loss forecasting and model health reporting for cross-functional stakeholders by engineering Python/PySpark ETL pipelines across delinquency, payment, and sales data and building recurring Tableau dashboards, reducing reporting turnaround by 40%.</li>
+            </ul>
+            <div class="chips"><span class="chip">PySpark</span><span class="chip">Python</span><span class="chip">drift detection</span><span class="chip">ETL</span><span class="chip">Tableau</span></div>
+        </div>
+
+        <div class="entry">
+            <div class="entry-head">
+                <h3>John Deere <span class="role">// Machine Learning Intern, Self-Driving Combines</span></h3>
+                <span class="when">Sept 2025 – Aug 2026</span>
+            </div>
+            <ul>
+                <li>Deployed an ML artifact removal pipeline to 10K+ farmers using PyTorch, reducing yield map noise by 73%, validated through a 20-customer panel.</li>
+                <li>Designed and implemented a self-supervised learning quality metric adopted company-wide as a customer-facing standard, enabling automated scoring and flagging of low-confidence regions.</li>
+                <li>Developed computer vision and reinforcement learning features for autonomous combine harvesters, integrating multi-sensor fusion for real-time obstacle detection and harvesting path optimization.</li>
+                <li>Translated complex analytical findings into reports and presentations, communicating technical insights to key stakeholders to inform business decisions.</li>
+            </ul>
+            <div class="chips"><span class="chip">PyTorch</span><span class="chip">transformers</span><span class="chip">reinforcement learning</span><span class="chip">computer vision</span><span class="chip">sensor fusion</span></div>
+        </div>
+
+        <div class="entry">
+            <div class="entry-head">
+                <h3>MIT Lincoln Laboratory <span class="role">// Software Engineering (AI) Intern</span></h3>
+                <span class="when">May 2024 – June 2025</span>
+            </div>
+            <ul>
+                <li>Engineered a deep learning pipeline to classify 3D printing failures using a curated 10K-image subset of the CAXTON dataset.</li>
+                <li>Benchmarked ResNet, ViT, and Swin models with ResNet50 achieving 89% accuracy; used feature extraction to cut model size by 99.9%.</li>
+                <li>Resolved data quality issues and conducted model analysis to inform autonomous defect detection in additive manufacturing.</li>
+                <li>Fine-tuned BERT and integrated SVMs using PyTorch and Hugging Face to build a robust fake news classifier.</li>
+                <li>Benchmarked CNNs, RNNs, and transformers to optimize performance and generalize misinformation detection across sources.</li>
+            </ul>
+            <div class="chips"><span class="chip">computer vision</span><span class="chip">NLP</span><span class="chip">BERT</span><span class="chip">anomaly detection</span><span class="chip">Hugging Face</span></div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="sh"><span class="cmd"><i>$</i> ls ~/projects</span><h2>projects</h2></div>
+
+        <article class="feat">
+            <div class="stat"><b>82%</b><span>of measured CPU memory bandwidth</span></div>
+            <div>
+                <h3><a href="https://github.com/Rhea-Shah23/marrow" target="_blank" rel="noopener">LLM Inference Engine With a Self-Generating ARM64 Kernel Compiler (<code>marrow</code>)</a></h3>
+                <div class="when">July 2026 – Present</div>
+                <p>Built a zero-dependency LLM inference engine in C11 for Apple Silicon with a runtime ARM64 assembler that JIT-compiles quantized GEMV kernels, reaching 82% of measured CPU memory bandwidth.</p>
+                <div class="chips"><span class="chip">C11</span><span class="chip">ARM64</span><span class="chip">JIT</span><span class="chip">quantization</span><span class="chip">Apple Silicon</span></div>
+                <a class="go" href="https://github.com/Rhea-Shah23/marrow" target="_blank" rel="noopener">view on github</a>
+            </div>
+        </article>
+
+        <article class="feat">
+            <div class="stat"><b class="txt">Spotlight</b><span>NeurIPS 2024, state-of-the-art classifier</span></div>
+            <div>
+                <h3><a href="https://github.com/Rhea-Shah23/DiabeticRetinopathyResearch" target="_blank" rel="noopener">2024 NeurIPS Spotlight: SOTA Diabetic Retinopathy Classifier</a></h3>
+                <div class="when">June 2023 – July 2024</div>
+                <p>Advancing Diabetic Retinopathy Diagnosis: Deep Learning Approach Using Vision Transformers.</p>
+                <div class="chips"><span class="chip">NeurIPS 2024</span><span class="chip">vision transformers</span><span class="chip">medical imaging</span></div>
+                <a class="go" href="https://github.com/Rhea-Shah23/DiabeticRetinopathyResearch" target="_blank" rel="noopener">view on github</a>
+            </div>
+        </article>
+
+        <div class="more">
+            <div class="label">// also</div>
+            <a href="https://github.com/Rhea-Shah23/x-engagement-predictor" target="_blank" rel="noopener"><b>TweetSim</b> <span>predict tweet engagement before you post (CLI, NLP)</span></a>
+            <a href="https://github.com/Rhea-Shah23/ARGreeksLab" target="_blank" rel="noopener"><b>ARGreeksLab</b> <span>visualize 3D options pricing in AR (iOS)</span></a>
+            <a href="https://github.com/Rhea-Shah23/CryptoRiskEngine" target="_blank" rel="noopener"><b>CryptoRiskEngine</b> <span>distributed real-time risk engine for crypto derivatives</span></a>
+        </div>
+    </section>
+
+    <section id="communities">
+        <div class="sh"><span class="cmd"><i>$</i> ls ~/communities</span><h2>communities &amp; leadership</h2></div>
+
+        <div class="entry">
+            <div class="entry-head">
+                <h3>Quant @ Illinois <span class="role">// Software Team</span></h3>
+                <span class="when">Jan 2026 – Present</span>
+            </div>
+            <ul>
+                <li>Build and maintain software tools supporting the club's quantitative finance initiatives.</li>
+                <li>Work on a cross-functional team bridging software engineering and finance, helping shape the club's technical direction.</li>
+            </ul>
+        </div>
+
+        <div class="entry">
+            <div class="entry-head">
+                <h3>Founders <span class="role">// Explorations Team Member</span></h3>
+                <span class="when">Aug 2026 – Present</span>
+            </div>
+            <ul>
+                <li>Building a community that exposes the "real side" of building startups.</li>
+                <li>Currently focused on hosting women in entrepreneurship events and creating a startup resource map.</li>
+            </ul>
+        </div>
+
+        <div class="entry">
+            <div class="entry-head">
+                <h3>Women in Computer Science <span class="role">// Explorations Co-Chair</span></h3>
+                <span class="when">Aug 2025 – Present</span>
+            </div>
+            <ul>
+                <li>Previously on the Workshops Committee: designed and developed machine learning and computing workshops for college and high school students, consistently engaging audiences of 30+.</li>
+                <li>Created accessible educational content introducing underrepresented groups to computing, building a welcoming learning environment that helps bridge the gender gap in tech education.</li>
+            </ul>
+        </div>
+
+        <div class="entry">
+            <div class="entry-head">
+                <h3>BuildIllinois <span class="role">// Executive Board</span></h3>
+                <span class="when">Aug 2025 – Present</span>
+            </div>
+            <ul>
+                <li>Organized a 500+ person hackathon, sponsored by YC-backed companies, fostering collaboration among student developers.</li>
+                <li>Built an entrepreneurial ecosystem at UIUC through hackathons, summits, and retreats connecting 1,000+ students with investors and founders from Y Combinator, Sequoia, and Google.</li>
+                <li>Facilitated partnerships with VCs and tech companies, securing $120k+ in prizes and fast-track opportunities to accelerators for student builders.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="now">
+        <div class="sh"><span class="cmd"><i>$</i> graph ~/curiosities</span><h2>now learning &amp; cool stuff</h2></div>
+
+        <div class="const" id="const">
+            <svg viewBox="0 0 1000 540" role="group" aria-label="Interactive map of topics I'm learning and how they connect"></svg>
+            <div class="readout" id="readout" aria-live="polite"><span class="p">&gt;</span> <span class="k">hover or tab to a node to see what connects to what</span></div>
+            <div class="legend"><span><i class="f"></i>on my mind now</span><span><i></i>in the queue</span><span>lines = ideas that rhyme</span></div>
+        </div>
+        <div class="topic-list" id="topicList"></div>
+    </section>
+
+</main>
+
+<footer>
+    <div class="wrap">
+        <span>© Rhea Shah</span>
+        <span><a href="photos.html">photos</a> · <a href="blog.html">blog</a> · <a href="https://rheatshah.substack.com" target="_blank" rel="noopener">substack</a></span>
+    </div>
+</footer>
+
+<script>
+(function () {
+    // ---- topic data: edit freely. cluster: letters | minds | eyes | systems. now: true = on my mind now.
+    var CL = {
+        letters: { name: 'letters', color: 'var(--c-letters)', x: 60,  y: 40 },
+        minds:   { name: 'minds',   color: 'var(--c-minds)',   x: 420, y: 40 },
+        eyes:    { name: 'eyes',    color: 'var(--c-eyes)',    x: 790, y: 40 },
+        systems: { name: 'systems', color: 'var(--c-systems)', x: 60,  y: 330 }
+    };
+    var N = [
+        { id: 'classical', t: 'Classical literature', c: 'letters', now: 1, hub: 1, x: 150, y: 125, n: 'the ones that have survived for a reason' },
+        { id: 'poetry',    t: 'Poetry',               c: 'letters', now: 1, hub: 1, x: 320, y: 100, n: 'compression, but for feelings' },
+        { id: 'tragedy',   t: 'Greek tragedy',        c: 'letters', x: 90,  y: 225, n: 'and why it still works' },
+        { id: 'epic',      t: 'Epic poetry',          c: 'letters', x: 280, y: 215, n: 'read aloud, ideally' },
+
+        { id: 'phil',      t: 'Philosophy',           c: 'minds', now: 1, hub: 1, x: 480, y: 150, n: 'the oldest debugging' },
+        { id: 'spinoza',   t: 'Spinoza',              c: 'minds', now: 1, hub: 1, x: 610, y: 100, n: 'wrote his Ethics like a geometry textbook' },
+        { id: 'religion',  t: 'Religion',             c: 'minds', now: 1, hub: 1, x: 620, y: 215, n: 'how people have answered the big questions' },
+        { id: 'comp',      t: 'Comparative religion', c: 'minds', x: 560, y: 300, n: 'where the stories rhyme' },
+        { id: 'sci',       t: 'Philosophy of science',c: 'minds', x: 400, y: 275, n: 'what counts as knowing something' },
+
+        { id: 'realism',   t: 'Realism',              c: 'eyes', now: 1, hub: 1, x: 860, y: 110, n: 'painting what is actually there' },
+        { id: 'courbet',   t: 'Courbet & the Realists',c: 'eyes', x: 880, y: 200, n: 'a movement that decided to stop idealizing' },
+        { id: 'crime',     t: 'True crime',           c: 'eyes', now: 1, hub: 1, x: 760, y: 300, a: 'r', n: 'mostly about people, honestly' },
+        { id: 'forensic',  t: 'Forensic science',     c: 'eyes', x: 880, y: 365, n: 'the true-crime rabbit hole, with methodology' },
+
+        { id: 'pareto',    t: 'Pareto fronts',        c: 'systems', now: 1, hub: 1, x: 190, y: 400, n: 'what the trade-off curve looks like when nothing is free' },
+        { id: 'moo',       t: 'Multi-objective optimization', c: 'systems', x: 60, y: 490, n: 'Pareto fronts, beyond the picture' },
+        { id: 'game',      t: 'Game theory & mechanism design', c: 'systems', x: 400, y: 495, n: 'incentives, formalized' },
+        { id: 'startup',   t: 'Startup building',     c: 'systems', x: 430, y: 410, n: 'the real side, via Founders' },
+        { id: 'drift',     t: 'Model drift',          c: 'systems', now: 1, x: 560, y: 455, n: 'how to notice when a model quietly stops being right' },
+        { id: 'jit',       t: 'JIT & assemblers',     c: 'systems', now: 1, x: 600, y: 385, n: 'from building marrow: code that writes code' },
+        { id: 'bw',        t: 'Memory bandwidth',     c: 'systems', now: 1, x: 770, y: 440, a: 'r', n: 'why 82% of the roofline is a good day' },
+        { id: 'quant',     t: 'Quantization',         c: 'systems', x: 900, y: 480, n: 'how little precision a model can get away with' },
+        { id: 'compilers', t: 'Compilers',            c: 'systems', x: 740, y: 515, a: 'r', n: 'more of what marrow started' }
+    ];
+    var E = [
+        ['classical','poetry'], ['classical','tragedy'], ['classical','epic'], ['poetry','epic'], ['classical','phil'],
+        ['phil','spinoza'], ['spinoza','religion'], ['religion','comp'], ['phil','sci'], ['phil','religion'],
+        ['realism','courbet'], ['crime','forensic'], ['realism','crime'],
+        ['pareto','moo'], ['moo','game'], ['pareto','game'], ['game','startup'], ['pareto','startup'],
+        ['jit','compilers'], ['jit','bw'], ['bw','quant'], ['quant','compilers'], ['drift','sci'], ['drift','jit'],
+        ['game','phil']
+    ];
+
+    var byId = {}; N.forEach(function (n) { byId[n.id] = n; n.nb = []; });
+    E.forEach(function (e) { byId[e[0]].nb.push(e[1]); byId[e[1]].nb.push(e[0]); });
+
+    var NS = 'http://www.w3.org/2000/svg';
+    function el(name, attrs, parent) {
+        var e = document.createElementNS(NS, name);
+        for (var k in attrs) e.setAttribute(k, attrs[k]);
+        if (parent) parent.appendChild(e);
+        return e;
+    }
+
+    var wrap = document.getElementById('const'), svg = wrap.querySelector('svg'), out = document.getElementById('readout');
+    var edgeEls = [];
+
+    Object.keys(CL).forEach(function (k) {
+        var z = el('text', { 'class': 'zone', x: CL[k].x, y: CL[k].y }, svg);
+        z.textContent = '// ' + CL[k].name;
+    });
+
+    E.forEach(function (e) {
+        var a = byId[e[0]], b = byId[e[1]];
+        var mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2;
+        var dx = b.x - a.x, dy = b.y - a.y, len = Math.sqrt(dx * dx + dy * dy) || 1;
+        var bend = Math.min(30, len * 0.12);
+        var cx = mx - dy / len * bend, cy = my + dx / len * bend;
+        var path = el('path', { 'class': 'edge', d: 'M' + a.x + ' ' + a.y + ' Q' + cx + ' ' + cy + ' ' + b.x + ' ' + b.y }, svg);
+        edgeEls.push({ a: e[0], b: e[1], el: path });
+    });
+
+    var nodeEls = {};
+    N.forEach(function (n) {
+        var g = el('g', { 'class': 'node' + (n.now ? ' now' : '') + (n.hub ? ' hub' : ''), tabindex: 0, role: 'img', 'aria-label': n.t + ': ' + n.n }, svg);
+        g.style.setProperty('--c', CL[n.c].color);
+        el('circle', { cx: n.x, cy: n.y, r: n.hub ? 9 : 6.5 }, g);
+        var right = n.a ? n.a === 'r' : n.x < 700;
+        var tx = el('text', { x: n.x + (right ? 15 : -15), y: n.y + 4, 'text-anchor': right ? 'start' : 'end' }, g);
+        tx.textContent = n.t;
+        nodeEls[n.id] = g;
+        g.addEventListener('mouseenter', function () { focus(n); });
+        g.addEventListener('focus', function () { focus(n); });
+        g.addEventListener('mouseleave', blur);
+        g.addEventListener('blur', blur);
+    });
+
+    function focus(n) {
+        wrap.classList.add('focus');
+        Object.keys(nodeEls).forEach(function (id) { nodeEls[id].classList.toggle('on', id === n.id || n.nb.indexOf(id) > -1); });
+        edgeEls.forEach(function (e) { e.el.classList.toggle('hot', e.a === n.id || e.b === n.id); });
+        var links = n.nb.map(function (id) { return byId[id].t; }).join(', ');
+        out.innerHTML = '';
+        var p = document.createElement('div');
+        p.innerHTML = '<span class="p">&gt;</span> <b></b> <span class="k">// ' + (n.now ? 'on my mind now' : 'in the queue') + '</span>';
+        p.querySelector('b').textContent = n.t.toLowerCase() + ': ' + n.n;
+        var q = document.createElement('div'); q.className = 'k'; q.textContent = 'connects to: ' + links;
+        out.appendChild(p); out.appendChild(q);
+    }
+    function blur() {
+        wrap.classList.remove('focus');
+        Object.keys(nodeEls).forEach(function (id) { nodeEls[id].classList.remove('on'); });
+        edgeEls.forEach(function (e) { e.el.classList.remove('hot'); });
+        out.innerHTML = '<span class="p">&gt;</span> <span class="k">hover or tab to a node to see what connects to what</span>';
+    }
+
+    // narrow-screen fallback: grouped list from the same data
+    var list = document.getElementById('topicList');
+    Object.keys(CL).forEach(function (k) {
+        var h = document.createElement('h4'); h.textContent = '// ' + CL[k].name; list.appendChild(h);
+        var ul = document.createElement('ul'); ul.style.padding = 0;
+        N.filter(function (n) { return n.c === k; }).forEach(function (n) {
+            var li = document.createElement('li');
+            li.className = n.now ? 'now' : '';
+            li.style.setProperty('--c', CL[k].color);
+            li.innerHTML = '<b></b><small></small>';
+            li.querySelector('b').textContent = n.t;
+            li.querySelector('small').textContent = n.n;
+            ul.appendChild(li);
+        });
+        list.appendChild(ul);
+    });
+
+    // highlight current section in nav
+    var links = document.querySelectorAll('.bar nav a[href^="#"]');
+    if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (entries) {
+            entries.forEach(function (e) {
+                if (e.isIntersecting) {
+                    links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id); });
+                }
+            });
+        }, { rootMargin: '-40% 0px -55% 0px' });
+        links.forEach(function (a) {
+            var s = document.querySelector(a.getAttribute('href'));
+            if (s) io.observe(s);
+        });
+    }
+})();
+</script>
 </body>
 </html>

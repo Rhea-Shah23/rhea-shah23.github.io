@@ -3,253 +3,107 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Photos - Rhea Shah</title>
-    <link rel="icon" href="favicon.svg"/>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Courier New', monospace;
-            background-color: #f5f5f5;
-            color: #2c2c2c;
-            line-height: 1.6;
-            padding: 40px 20px;
-            font-weight: 550;
-        }
-
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-
-        .header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 20px 0;
-            border-bottom: 1px solid #d0d0d0;
-            margin-bottom: 60px;
-        }
-
-        .back-link {
-            color: #2c2c2c;
-            text-decoration: none;
-            transition: color 0.3s;
-        }
-
-        .back-link:hover {
-            color: #666;
-        }
-
-        .page-title {
-            font-size: 32px;
-        }
-
-        .photo-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 40px;
-            margin-bottom: 60px;
-        }
-
-        .photo-item {
-            display: flex;
-            flex-direction: column;
-            gap: 15px;
-        }
-
-        .photo-container {
-            width: 100%;
-            aspect-ratio: 4/3;
-            border: 2px solid #d0d0d0;
-            background-color: #e8e8e8;
-            overflow: hidden;
-            transition: transform 0.3s ease;
-        }
-
-        .photo-container:hover {
-            transform: scale(1.02);
-        }
-
-        .photo-container img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-
-        .photo-caption {
-            font-size: 14px;
-            color: #666;
-            padding: 0 5px;
-        }
-
-        .photo-location {
-            font-size: 12px;
-            color: #999;
-            padding: 0 5px;
-        }
-
-        .placeholder-text {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            width: 100%;
-            height: 100%;
-            color: #999;
-            font-size: 14px;
-        }
-
-        @media (max-width: 768px) {
-            .photo-grid {
-                grid-template-columns: 1fr;
-                gap: 30px;
-            }
-
-            .page-title {
-                font-size: 24px;
-            }
-
-            .header {
-                flex-direction: column;
-                gap: 15px;
-                align-items: flex-start;
-            }
-        }
-    </style>
+    <title>Photos — Rhea Shah</title>
+    <link rel="icon" href="favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="container">
-        <div class="header">
-            <div class="page-title">//photos</div>
-            <a href="index.html" class="back-link">← back to home</a>
-        </div>
-
-        <div class="photo-grid">
-            <!-- Photo 1 -->
-            <div class="photo-item">
-                <div class="photo-container">
-                    <!-- Replace 'photo1.jpg' with your actual image path -->
-                    <img src="website_photos/kili_summit.jpeg" alt="mt. kilimanjaro summit">
-                </div>
-                <div class="photo-caption">// mt.kilimanjaro summit picture</div>
-                <div class="photo-location">kilimanjaro; jan 2024</div>
-            </div>
-
-            <!-- Photo 2 -->
-            <div class="photo-item">
-                <div class="photo-container">
-                    <img src="website_photos/norway.jpeg" alt="norway">
-                </div>
-                <div class="photo-caption">// norway lookout</div>
-                <div class="photo-location">norway; aug 2025</div>
-            </div>
-
-            <!-- Photo 3 -->
-            <div class="photo-item">
-                <div class="photo-container">
-                    <img src="website_photos/salkantay.jpeg" alt="salkantay trek">
-                </div>
-                <div class="photo-caption">// post-passionfruit farm hike</div>
-                <div class="photo-location">salkantay trek; june 2025</div>
-            </div>
-
-            <!-- Photo 4 -->
-            <div class="photo-item">
-                <div class="photo-container">
-                    <img src="website_photos/grad.jpeg" alt="graduation">
-                </div>
-                <div class="photo-caption">// high school graduation</div>
-                <div class="photo-location">illinois; may 2025</div>
-            </div>
-
-            <!-- Photo 5 -->
-            <div class="photo-item">
-                <div class="photo-container">
-                    <img src="website_photos/sectionals.jpeg" alt="sectional championship">
-                </div>
-                <div class="photo-caption">// ihsa badminton sectional champions!</div>
-                <div class="photo-location">illinois; may 2025</div>
-            </div>
-
-            <!-- Photo 6 -->
-            <div class="photo-item">
-                <div class="photo-container">
-                    <img src="website_photos/bike.jpeg" alt="training ride">
-                </div>
-                <div class="photo-caption">// bike ride through the fields</div>
-                <div class="photo-location">urbana-champaign; aug 2025</div>
-            </div>
-
-            <div class="photo-item">
-                <div class="photo-container">
-                    <img src="website_photos/car.jpeg" alt="looking out car">
-                </div>
-                <div class="photo-caption">// pondering out of car window</div>
-                <div class="photo-location">norway; july 2025</div>
-            </div>
-
-            <div class="photo-item">
-                <div class="photo-container">
-                    <img src="website_photos/clash.jpeg" alt="clash">
-                </div>
-                <div class="photo-caption">// friendly competition poster</div>
-                <div class="photo-location">illinois; feb 2024</div>
-            </div>
-
-            <div class="photo-item">
-                <div class="photo-container">
-                    <img src="website_photos/kili_peak.jpeg" alt="kili peak">
-                </div>
-                <div class="photo-caption">// uhuru peak has never looked better</div>
-                <div class="photo-location">kilimanjaro; dec 2023</div>
-            </div>
-
-            <div class="photo-item">
-                <div class="photo-container">
-                    <img src="website_photos/kili_slop.jpeg" alt="kili view">
-                </div>
-                <div class="photo-caption">// sunset from above the clouds</div>
-                <div class="photo-location">kilimanjaro; dec 2023</div>
-            </div>
-
-            <div class="photo-item">
-                <div class="photo-container">
-                    <img src="website_photos/path.jpeg" alt="path at sunset">
-                </div>
-                <div class="photo-caption">// daily post-dinner walk</div>
-                <div class="photo-location">illinois; july 2023</div>
-            </div>
-
-            <div class="photo-item">
-                <div class="photo-container">
-                    <img src="website_photos/stars.jpeg" alt="stars">
-                </div>
-                <div class="photo-caption">// city of stars, are you shining just for me?</div>
-                <div class="photo-location">kilimanjaro, dec 2023</div>
-            </div>
-
-            <div class="photo-item">
-                <div class="photo-container">
-                    <img src="website_photos/tajmahal.jpeg" alt="family at taj mahal">
-                </div>
-                <div class="photo-caption">// taj mahal with fam</div>
-                <div class="photo-location">india; jan 2025</div>
-            </div>
-
-            <div class="photo-item">
-                <div class="photo-container">
-                    <img src="website_photos/triathlon.jpeg" alt="tri finish">
-                </div>
-                <div class="photo-caption">// finished first triathlon!</div>
-                <div class="photo-location">urbana-champaign; aug 2025</div>
-            </div>
-
-            <!-- Add more photos as needed by copying the photo-item structure -->
-        </div>
+<header class="bar">
+    <div class="wrap">
+        <div class="path">rhea@uiuc:<b>~/photos</b>$</div>
+        <nav>
+            <a href="index.html">home</a>
+            <a href="photos.html" class="on">photos</a>
+            <a href="blog.html">blog</a>
+        </nav>
     </div>
+</header>
+
+<main class="wrap">
+    <div class="page-head">
+        <h1>photos</h1>
+        <p>// things I've pointed a camera at</p>
+    </div>
+    <div class="photo-grid">
+        <div class="photo-item"><figure>
+            <div class="photo-frame" data-cap="// mt.kilimanjaro summit picture" data-loc="kilimanjaro; jan 2024"><img src="website_photos/kili_summit.jpeg" alt="mt. kilimanjaro summit" loading="lazy"></div>
+            <figcaption><div class="photo-caption">// mt.kilimanjaro summit picture</div><div class="photo-location">kilimanjaro; jan 2024</div></figcaption>
+        </figure></div>
+        <div class="photo-item"><figure>
+            <div class="photo-frame" data-cap="// norway lookout" data-loc="norway; aug 2025"><img src="website_photos/norway.jpeg" alt="norway" loading="lazy"></div>
+            <figcaption><div class="photo-caption">// norway lookout</div><div class="photo-location">norway; aug 2025</div></figcaption>
+        </figure></div>
+        <div class="photo-item"><figure>
+            <div class="photo-frame" data-cap="// post-passionfruit farm hike" data-loc="salkantay trek; june 2025"><img src="website_photos/salkantay.jpeg" alt="salkantay trek" loading="lazy"></div>
+            <figcaption><div class="photo-caption">// post-passionfruit farm hike</div><div class="photo-location">salkantay trek; june 2025</div></figcaption>
+        </figure></div>
+        <div class="photo-item"><figure>
+            <div class="photo-frame" data-cap="// high school graduation" data-loc="illinois; may 2025"><img src="website_photos/grad.jpeg" alt="graduation" loading="lazy"></div>
+            <figcaption><div class="photo-caption">// high school graduation</div><div class="photo-location">illinois; may 2025</div></figcaption>
+        </figure></div>
+        <div class="photo-item"><figure>
+            <div class="photo-frame" data-cap="// ihsa badminton sectional champions!" data-loc="illinois; may 2025"><img src="website_photos/sectionals.jpeg" alt="sectional championship" loading="lazy"></div>
+            <figcaption><div class="photo-caption">// ihsa badminton sectional champions!</div><div class="photo-location">illinois; may 2025</div></figcaption>
+        </figure></div>
+        <div class="photo-item"><figure>
+            <div class="photo-frame" data-cap="// bike ride through the fields" data-loc="urbana-champaign; aug 2025"><img src="website_photos/bike.jpeg" alt="training ride" loading="lazy"></div>
+            <figcaption><div class="photo-caption">// bike ride through the fields</div><div class="photo-location">urbana-champaign; aug 2025</div></figcaption>
+        </figure></div>
+        <div class="photo-item"><figure>
+            <div class="photo-frame" data-cap="// pondering out of car window" data-loc="norway; july 2025"><img src="website_photos/car.jpeg" alt="looking out car" loading="lazy"></div>
+            <figcaption><div class="photo-caption">// pondering out of car window</div><div class="photo-location">norway; july 2025</div></figcaption>
+        </figure></div>
+        <div class="photo-item"><figure>
+            <div class="photo-frame" data-cap="// friendly competition poster" data-loc="illinois; feb 2024"><img src="website_photos/clash.jpeg" alt="clash" loading="lazy"></div>
+            <figcaption><div class="photo-caption">// friendly competition poster</div><div class="photo-location">illinois; feb 2024</div></figcaption>
+        </figure></div>
+        <div class="photo-item"><figure>
+            <div class="photo-frame" data-cap="// uhuru peak has never looked better" data-loc="kilimanjaro; dec 2023"><img src="website_photos/kili_peak.jpeg" alt="kili peak" loading="lazy"></div>
+            <figcaption><div class="photo-caption">// uhuru peak has never looked better</div><div class="photo-location">kilimanjaro; dec 2023</div></figcaption>
+        </figure></div>
+        <div class="photo-item"><figure>
+            <div class="photo-frame" data-cap="// sunset from above the clouds" data-loc="kilimanjaro; dec 2023"><img src="website_photos/kili_slop.jpeg" alt="kili view" loading="lazy"></div>
+            <figcaption><div class="photo-caption">// sunset from above the clouds</div><div class="photo-location">kilimanjaro; dec 2023</div></figcaption>
+        </figure></div>
+        <div class="photo-item"><figure>
+            <div class="photo-frame" data-cap="// daily post-dinner walk" data-loc="illinois; july 2023"><img src="website_photos/path.jpeg" alt="path at sunset" loading="lazy"></div>
+            <figcaption><div class="photo-caption">// daily post-dinner walk</div><div class="photo-location">illinois; july 2023</div></figcaption>
+        </figure></div>
+        <div class="photo-item"><figure>
+            <div class="photo-frame" data-cap="// city of stars, are you shining just for me?" data-loc="kilimanjaro, dec 2023"><img src="website_photos/stars.jpeg" alt="stars" loading="lazy"></div>
+            <figcaption><div class="photo-caption">// city of stars, are you shining just for me?</div><div class="photo-location">kilimanjaro, dec 2023</div></figcaption>
+        </figure></div>
+        <div class="photo-item"><figure>
+            <div class="photo-frame" data-cap="// taj mahal with fam" data-loc="india; jan 2025"><img src="website_photos/tajmahal.jpeg" alt="family at taj mahal" loading="lazy"></div>
+            <figcaption><div class="photo-caption">// taj mahal with fam</div><div class="photo-location">india; jan 2025</div></figcaption>
+        </figure></div>
+        <div class="photo-item"><figure>
+            <div class="photo-frame" data-cap="// finished first triathlon!" data-loc="urbana-champaign; aug 2025"><img src="website_photos/triathlon.jpeg" alt="tri finish" loading="lazy"></div>
+            <figcaption><div class="photo-caption">// finished first triathlon!</div><div class="photo-location">urbana-champaign; aug 2025</div></figcaption>
+        </figure></div>
+    </div>
+</main>
+<div class="lightbox" id="lb" aria-hidden="true"><img alt=""><div class="cap"></div></div>
+<footer><div class="wrap"><span>© Rhea Shah</span><span><a href="index.html">home</a> · <a href="https://rheatshah.substack.com" target="_blank" rel="noopener">substack</a></span></div></footer>
+<script>
+(function () {
+    var lb = document.getElementById('lb'), img = lb.querySelector('img'), cap = lb.querySelector('.cap');
+    function close() { lb.classList.remove('open'); lb.setAttribute('aria-hidden', 'true'); }
+    document.querySelectorAll('.photo-frame').forEach(function (f) {
+        f.addEventListener('click', function () {
+            var i = f.querySelector('img');
+            img.src = i.src; img.alt = i.alt;
+            cap.textContent = f.dataset.cap;
+            var s = document.createElement('span'); s.textContent = f.dataset.loc; cap.appendChild(s);
+            lb.classList.add('open'); lb.setAttribute('aria-hidden', 'false');
+        });
+    });
+    lb.addEventListener('click', close);
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+})();
+</script>
 </body>
 </html>
