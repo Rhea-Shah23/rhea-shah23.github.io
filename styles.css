@@ -113,6 +113,7 @@ section > :not(.sh) { grid-column: 2; }
 .entry-head h3 .role { font-weight: 400; color: var(--muted); }
 .entry-head .when { color: var(--muted); font-size: 12.5px; white-space: nowrap; }
 .entry ul { margin: 10px 0 0; padding: 0; list-style: none; }
+.entry .sub-role { margin-top: 10px; }
 .entry li { position: relative; padding-left: 20px; margin-bottom: 8px; }
 .entry li::before { content: '>'; position: absolute; left: 0; color: var(--accent); }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
